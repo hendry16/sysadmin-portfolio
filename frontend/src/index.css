@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tn-bg: #1a1b26;
+  --color-tn-card: #24283b;
+  --color-tn-border: #414868;
+  --color-tn-text: #c0caf5;
+  --color-tn-muted: #9aa5ce;
+  --color-tn-dim: #565f89;
+  --color-tn-blue: #7aa2f7;
+  --color-tn-cyan: #7dcfff;
+  --color-tn-green: #9ece6a;
+  --color-tn-yellow: #e0af68;
+  --color-tn-purple: #bb9af7;
+}
+
+body {
+  background-color: #1a1b26;
+  color: #c0caf5;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
